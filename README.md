@@ -11,8 +11,9 @@ I work where product decisions, engineering teams and the people who use the sof
 - **[Override](https://elpiro.design/lab/override/)**: a short game about when to accept, verify, challenge or override AI advice at work.
 - **[PromptLab](https://elpiro.design/lab/promptlab/)**: turns a vague request into a clear, structured prompt. No AI calls.
 - **[UX Detective](https://elpiro.design/lab/ux-detective/)**: find the usability problem and name the heuristic it breaks.
+- **[ScAi Lab](https://elpiro.design/work/scai/#demo)**: check sprint findings against their sources. Fictional data, no AI calls.
 
-All three run in the browser. Nothing you type is sent or stored.
+All four run in the browser. Nothing you type is sent or stored.
 
 ## Work behind the apps
 
